@@ -1,0 +1,27 @@
+{
+  "name": "telegram-survey-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for job application surveys",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "mongoose": "^7.5.0",
+    "node-telegram-bot-api": "^0.61.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "survey",
+    "job",
+    "application"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
